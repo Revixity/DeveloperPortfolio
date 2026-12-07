@@ -28,3 +28,7 @@ Run python3 API/summary.py to inspect the saved responses. Profile counts can ch
 ## 4. Career portfolio
 
 [Résumé](Portfolio/resume.pdf) · [Learning roadmap](Portfolio/learning_roadmap.md) · [GitHub profile capture](Screenshots/github_profile.png) · [LinkedIn profile capture](Screenshots/linkedin_profile.png)
+
+[LinkedIn project](Screenshots/linkedin_project.png)
+
+Run bash ShellScripts/verify.sh in a fresh Ubuntu checkout to collect the output, back up the project and compare the archived report with the original. Review the local results before sharing.
