@@ -1,0 +1,10 @@
+Revanth Reddy | 2601730075 | Mon Dec  7 07:15:45 IST 2026
+Logical CPUs:                                  2
+CPU:                              AMD Ryzen AI 9 465 w/ Radeon 880M
+Cores: 2
+Memory (total / used): 3.3Gi / 1.2Gi
+Top processes (CPU %, PID, command)
+ 140    5363 ps
+40.0    5364 sort
+25.0    5365 head
+Report generated successfully.

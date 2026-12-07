@@ -1,0 +1,45 @@
+total 80
+drwxr-x--- 15 revanth revanth 4096 Dec  7 07:15 .
+drwxr-xr-x  3 root    root    4096 Dec  4 01:59 ..
+-rw-r--r--  1 revanth revanth  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 revanth revanth 3771 Feb 13  2026 .bashrc
+drwx------ 13 revanth revanth 4096 Dec  7 07:10 .cache
+drwx------ 12 revanth revanth 4096 Dec  7 07:10 .config
+drwx------  4 revanth revanth 4096 Dec  7 07:08 .local
+-rw-r--r--  1 revanth revanth  807 Feb 13  2026 .profile
+drwx------  2 revanth revanth 4096 Dec  7 07:08 .ssh
+-rw-rw-r--  1 revanth revanth  217 Dec  7 07:15 .wget-hsts
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Desktop
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Documents
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Downloads
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Music
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Pictures
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Public
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Templates
+drwxr-xr-x  2 revanth revanth 4096 Dec  7 07:08 Videos
+-rw-rw-r--  1 revanth revanth  232 Dec  7 07:14 run.sh
+drwx------  4 revanth revanth 4096 Dec  7 07:08 snap
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  2.5  0.5  26096 17600 ?        Ss   07:06   0:13 /usr/lib/systemd/systemd --switched-root --system --deserialize=57 splash
+root           2  0.0  0.0      0     0 ?        S    07:06   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    07:06   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   07:06   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   07:06   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   07:06   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   07:06   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   07:06   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I    07:06   0:00 [kworker/0:0-events]
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           680M  3.3M  677M   1% /run
+/dev/sda2        39G   11G   26G  29% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+efivarfs        256K   43K  209K  17% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.7G  616K  1.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/sda1       1.1G  6.4M  1.1G   1% /boot/efi
+tmpfs           340M  112K  340M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/revanth/Ubuntu 26.04.1 LTS amd64
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.2Gi       486Mi        25Mi       1.9Gi       2.2Gi
+Swap:          3.8Gi          0B       3.8Gi
