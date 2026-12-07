@@ -19,6 +19,8 @@ Run these commands from the repository root on Ubuntu:
 
 The backup script writes timestamped archives and a log to ~/DeveloperPortfolio_Backups. The [earlier archive readback](Screenshots/archive_readback.png) shows the manual exercise that preceded the script.
 
+[Ubuntu backup demonstration](Screenshots/backup_demo.png) — The script created a 500K archive. The verification script extracted the system report and compared it byte for byte with the original.
+
 ## 3. REST APIs
 
 [Requests and results](API/api_summary.md) · [Earlier GitHub lookup](Screenshots/github_api.png)

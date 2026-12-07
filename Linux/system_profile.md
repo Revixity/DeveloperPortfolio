@@ -10,6 +10,12 @@
 
 [Terminal capture](../Screenshots/system.png)
 
+## Installed Ubuntu guest
+
+The later run reported an AMD Ryzen AI 9 465 w/ Radeon 880M, 2 guest cores, 2 logical CPUs and 3.3 GiB RAM (1.2 GiB used). The 40 GiB VMware virtual disk reported ROTA=1. This flag describes the guest device and does not establish the physical drive type.
+
+[System report and backup verification](../Screenshots/backup_demo.png)
+
 ## Binary Number Representation
 
 | Division | Quotient | Remainder |
